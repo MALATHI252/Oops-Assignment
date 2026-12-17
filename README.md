@@ -1,4 +1,4 @@
-# 🐍 Python OOP Assignments
+#  Python OOP Assignments
 
 ## 📌 About the Repository
 
